@@ -39,7 +39,7 @@ function layout(title, content, activePath = '') {
 
   <footer>
     <div class="logo">AUTOPRIME</div>
-    <p>© 2024 AutoPrime Concessionária · Projeto Acadêmico Node.js · Todos os direitos reservados</p>
+    <p>© 2026 AutoPrime Concessionária · Projeto Acadêmico Node.js · Todos os direitos reservados</p>
     <p style="margin-top:0.5rem">Porta 6200 · Express.js · Node.js</p>
   </footer>
 
